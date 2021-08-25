@@ -19,10 +19,13 @@
 <li> gloves </li>
 </ol>
 <div>
+</div>
 <h3> Do you like cricket? </h3>
 <label for=yes>
-<input type=checkbox id=yes value=yes> yes
+<input type=checkbox id=yes value=yes name=yes-no/> yes
 </label>
+<label for=no>
+<input type=checkbox id=no value=no name=yes-no/> no
 
 
 
